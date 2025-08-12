@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Buggy Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to the Buggy Page!</h1>
+    <p>This page has <span class="bug-count">2</span> intentional bugs.</p>
+
+    <!-- Визуальный баг: кнопка с неправильным цветом -->
+    <button id="color-button">Click me (I'm broken)</button>
+
+    <!-- Функциональный баг: форма, которая не отправляется -->
+    <form id="broken-form">
+        <input type="text" placeholder="Enter your name">
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

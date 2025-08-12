@@ -1,0 +1,12 @@
+/* Визуальный баг: кнопка должна быть синей, но она красная */
+#color-button {
+    background-color: red;  /* Ошибка: должно быть blue */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#broken-form {
+    margin-top: 20px;
+}
